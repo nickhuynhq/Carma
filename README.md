@@ -49,8 +49,13 @@ $ cd carma
 $ npm install
 ```
 
-3. Start React App
-```$ npm start```
+3. Create a `.env` file pointing at the [Carma API](https://github.com/nickhuynhq/Carma-api)
+```
+VITE_API_URL=http://localhost:<API_PORT>
+```
+
+4. Start the dev server (requires Node 22)
+```$ npm run dev```
 
 ## Author
 
